@@ -1,0 +1,3 @@
+[submodule "CanalotuUefi"]
+	path = CanalotuUefi
+	url = git@github.com:LinhengXilan/CanalotuUefi.git

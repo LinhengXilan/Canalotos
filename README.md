@@ -1,0 +1,2 @@
+# Canalotos
+Canalotos是一个操作系统项目，使用GPLv2进行开源

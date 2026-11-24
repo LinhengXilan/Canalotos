@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="CanalotosLoader/CanalotosLoader.vcxproj" Id="41576228-41fa-42e3-81e5-d2f974aae2a9" />
+  <Project Path="CanalotuUefi/CanalotuUefi.vcxproj" Id="2a9f78e1-1dc7-4a68-a8e6-b248a956a824" />
+</Solution>
