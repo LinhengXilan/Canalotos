@@ -1,3 +1,9 @@
 [submodule "CanalotuUefi"]
 	path = CanalotuUefi
-	url = git@github.com:LinhengXilan/CanalotuUefi.git
+	url = https://github.com/LinhengXilan/CanalotuUefi.git
+[submodule "closkrnl"]
+	path = closkrnl
+	url = https://github.com/LinhengXilan/Canalotos-closkrnl.git
+[submodule "bootx64"]
+	path = bootx64
+	url = https://github.com/LinhengXilan/Canalotos-bootx64.git
