@@ -2,7 +2,7 @@
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
-  <Project Path="bootx64/bootx64.vcxproj" Id="41576228-41fa-42e3-81e5-d2f974aae2a9" />
+  <Project Path="closload/closload.vcxproj" Id="41576228-41fa-42e3-81e5-d2f974aae2a9" />
   <Project Path="CanalotuUefi/CanalotuUefi.vcxproj" Id="2a9f78e1-1dc7-4a68-a8e6-b248a956a824" />
   <Project Path="closkrnl/closkrnl.vcxproj" Id="e267ce5b-85b8-4f8f-bbf5-d5c6e716540f" />
 </Solution>

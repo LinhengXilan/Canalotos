@@ -5,5 +5,5 @@
 	path = closkrnl
 	url = https://github.com/LinhengXilan/Canalotos-closkrnl.git
 [submodule "bootx64"]
-	path = bootx64
-	url = https://github.com/LinhengXilan/Canalotos-bootx64.git
+	path = closload
+	url = https://github.com/LinhengXilan/Canalotos-closload.git
