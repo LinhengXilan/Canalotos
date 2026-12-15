@@ -7,3 +7,6 @@
 [submodule "closload"]
 	path = closload
 	url = https://github.com/LinhengXilan/Canalotos-closload.git
+[submodule "bootx64"]
+	path = bootx64
+	url = https://github.com/LinhengXilan/Canalotos-bootx64.git
